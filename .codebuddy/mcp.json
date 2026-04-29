@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "web_search": {
+      "type": "remote",
+      "url": "https://mcp-gateway.huya.info/devex/web-search/mcp/s/45a2wlntv8a2dn1l",
+      "oauth": false
+    }
+  }
+}
