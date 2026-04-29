@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../../../../../root/.codebuddy"
+		},
+		{
+			"path": "../../../../../../root/.config/opencode"
+		},
+		{
+			"path": "../../AgentScaffolds"
+		},
+		{
+			"path": "../../../../../../root/.claude"
+		},
+		{
+			"path": "../novaagent"
+		},
+		{
+			"path": "../../resources"
+		},
+		{
+			"path": "../OpenCodeAgentTemplate"
+		}
+	],
+	"settings": {}
+}
