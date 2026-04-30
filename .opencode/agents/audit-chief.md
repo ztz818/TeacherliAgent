@@ -1,7 +1,7 @@
 ---
 description: 主审官，统筹审计全流程，汇总分析交叉验证，生成最终报告
 mode: primary
-model: claude-codefox/claude-sonnet-4-6
+model: claude-codefox/claude-opus-4-6
 temperature: 0.1
 tools:
   write: true

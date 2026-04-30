@@ -1,7 +1,7 @@
 ---
 description: 信息侦查员，联网验证审计线索，多信源交叉验证
 mode: subagent
-model: claude-codefox/claude-sonnet-4-6
+model: claude-codefox/claude-opus-4-6
 temperature: 0.2
 color: "#9B59B6"
 tools:

@@ -13,16 +13,13 @@
 			"path": "../../AgentScaffolds"
 		},
 		{
-			"path": "../../../../../../root/.claude"
-		},
-		{
-			"path": "../novaagent"
-		},
-		{
 			"path": "../../resources"
 		},
 		{
 			"path": "../OpenCodeAgentTemplate"
+		},
+		{
+			"path": "../../AgentStudio"
 		}
 	],
 	"settings": {}
